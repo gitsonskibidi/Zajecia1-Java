@@ -1,0 +1,19 @@
+====================================================================
+INSTRUKCJE KOMPILACJI I URUCHOMIENIA - NetworkInterfaceInfo
+====================================================================
+
+
+
+1. LocalHostInfo (wyświetla informacje o hoście lokalnym):
+   java -cp out network.LocalHostInfo
+
+2. SocketInfo (łączy się z wybranymi stronami internetowymi):
+   java -cp out network.SocketInfo
+
+3. PortScanner (skanuje porty - wymagany argument: host):
+   java -cp out network.PortScanner localhost 65536
+   (skanuje porty 0-1000 na localhost)
+
+4. LinkExtractor (wyciąga linki z tekstu):
+   java -cp out network.LinkExtractor
+
